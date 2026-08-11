@@ -12,6 +12,7 @@ export const events = [
       "A conference focused on React, Next.js and modern frontend development.",
     rsvpCount: 245,
   },
+
   {
     id: "2",
     title: "AI & Machine Learning Meetup",
@@ -25,6 +26,7 @@ export const events = [
       "Learn about modern artificial intelligence, machine learning and generative AI.",
     rsvpCount: 180,
   },
+
   {
     id: "3",
     title: "DevOps Engineering Conference",
@@ -38,6 +40,7 @@ export const events = [
       "A meetup covering DevOps practices, CI/CD pipelines, Docker and Kubernetes.",
     rsvpCount: 320,
   },
+
   {
     id: "4",
     title: "Cloud Computing Meetup",
